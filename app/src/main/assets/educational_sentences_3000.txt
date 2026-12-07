@@ -1,0 +1,298 @@
+======================================================================
+Computer Engineering Bilingual Educational Sentences
+جملات آموزشی دوزبانه مهندسی کامپیوتر
+Format: English line + Persian translation line
+فرمت: خط انگلیسی + خط ترجمه فارسی
+======================================================================
+
+######################################################################
+# Category 1: Algorithms & Data Structures / الگوریتم‌ها و ساختار داده‌ها
+######################################################################
+
+1. Binary search locates a target value in a sorted array in logarithmic time.
+   جستجوی دودویی مقدار هدف را در یک آرایه مرتب‌شده در زمان لگاریتمی پیدا می‌کند.
+
+2. A hash table provides average constant-time complexity for key-value lookups.
+   جدول درهم‌سازی به‌طور میانگین پیچیدگی زمانی ثابت برای جستجوی کلید-مقدار فراهم می‌کند.
+
+3. Breadth-first search explores all neighbor nodes at the present depth before moving deeper.
+   جستجوی اول سطح تمام گره‌های همسایه را در عمق فعلی پیش از رفتن به عمق بیشتر بررسی می‌کند.
+
+4. Depth-first search uses a stack or recursion to traverse graph branches completely.
+   جستجوی اول عمق از پشته یا بازگشت برای پیمایش کامل شاخه‌های گراف استفاده می‌کند.
+
+5. Dynamic programming solves complex problems by storing results of overlapping subproblems.
+   برنامه‌نویسی پویا مسائل پیچیده را با ذخیره نتایج زیرمسائل هم‌پوشان حل می‌کند.
+
+6. A binary heap maintains the parent-child ordering property for efficient priority queues.
+   هیپ دودویی خاصیت ترتیب والد-فرزند را برای صف‌های اولویت کارآمد حفظ می‌کند.
+
+7. Merge sort guarantees O(n log n) worst-case time complexity using divide and conquer.
+   مرتب‌سازی ادغامی با روش تقسیم و حل پیچیدگی بدترین حالت O(n log n) را تضمین می‌کند.
+
+8. A balanced AVL tree prevents search performance from degrading to linear time.
+   درخت متوازن AVL از افت کارایی جستجو به زمان خطی جلوگیری می‌کند.
+
+9. Dijkstra's algorithm computes shortest paths in weighted graphs with non-negative edges.
+   الگوریتم دایکسترا کوتاه‌ترین مسیرها را در گراف‌های وزن‌دار با یال‌های نامنفی محاسبه می‌کند.
+
+10. Big-O notation describes the asymptotic upper bound of an algorithm's growth rate.
+    نمادگذاری Big-O کران بالای مجانبی نرخ رشد یک الگوریتم را توصیف می‌کند.
+
+11. A linked list allows dynamic memory allocation and O(1) insertion when the node reference is known.
+    لیست پیوندی تخصیص حافظه پویا و درج با پیچیدگی O(1) را در صورت داشتن ارجاع گره ممکن می‌سازد.
+
+12. Trie data structures accelerate prefix matching in autocomplete and routing tables.
+    ساختارهای داده Trie تطبیق پیشوند را در تکمیل خودکار و جداول مسیریابی تسریع می‌کنند.
+
+######################################################################
+# Category 2: Operating Systems / سیستم‌های عامل
+######################################################################
+
+13. A process is an executing program instance with its own isolated virtual address space.
+    فرایند یک نمونه در حال اجرای برنامه با فضای آدرس مجازی ایزوله‌شده اختصاصی است.
+
+14. Threads within the same process share memory space while maintaining separate execution stacks.
+    نخ‌های داخل یک فرایند فضای حافظه مشترک دارند اما پشته‌های اجرای مجزایی نگه می‌دارند.
+
+15. Context switching saves the current CPU register state before loading another thread.
+    تعویض زمینه وضعیت ثبات‌های فعلی پردازنده را پیش از بارگذاری نخ دیگر ذخیره می‌کند.
+
+16. Virtual memory maps logical addresses to physical frames using page tables and a TLB.
+    حافظه مجازی آدرس‌های منطقی را با کمک جدول صفحات و TLB به قاب‌های فیزیکی نگاشت می‌کند.
+
+17. A deadlock occurs when processes wait cyclically for resources held by one another.
+    بن‌بست زمانی رخ می‌دهد که فرایندها به‌صورت چرخه‌ای منتظر منابعی در اختیار یکدیگر بمانند.
+
+18. Semaphores and mutexes synchronize concurrent access to shared critical sections.
+    سمافورها و میوتکس‌ها دسترسی هم‌زمان به بخش‌های بحرانی مشترک را همگام‌سازی می‌کنند.
+
+19. Preemptive scheduling interrupts running tasks so higher-priority processes receive CPU time.
+    زمان‌بندی قبضه‌کننده وظایف در حال اجرا را متوقف می‌کند تا فرایندهای با اولویت بالاتر زمان پردازنده بگیرند.
+
+20. Page faults trigger the kernel to load missing memory pages from secondary storage.
+    خطای صفحه باعث می‌شود هسته سیستم‌عامل صفحات حافظه مفقود را از حافظه جانبی بارگذاری کند.
+
+21. System calls bridge user-space applications and privileged kernel-mode operations safely.
+    فراخوانی‌های سیستمی برنامه‌های فضای کاربر و عملیات سطح هسته ممتاز را به‌صورت ایمن متصل می‌کنند.
+
+22. Copy-on-write optimizes process forking by sharing read-only pages until modification occurs.
+    کپی در زمان نوشتن ایجاد فرایند جدید را با اشتراک صفحات فقط‌خواندنی تا لحظه تغییر بهینه می‌کند.
+
+######################################################################
+# Category 3: Computer Networks / شبکه‌های کامپیوتری
+######################################################################
+
+23. The TCP three-way handshake establishes a reliable connection using SYN and ACK packets.
+    دست‌دهی سه‌مرحله‌ای TCP یک اتصال مطمئن را با بسته‌های SYN و ACK برقرار می‌کند.
+
+24. DNS translates human-readable domain names into routable IP addresses across the internet.
+    سامانه نام دامنه نام‌های خوانای دامنه را به آدرس‌های IP قابل مسیریابی در اینترنت ترجمه می‌کند.
+
+25. Congestion control in TCP dynamically adjusts the sending window to avoid packet loss.
+    کنترل ازدحام در TCP پنجره ارسال را به‌صورت پویا تنظیم می‌کند تا از اتلاف بسته جلوگیری شود.
+
+26. HTTP/2 improves web latency through multiplexed streams and header compression over one connection.
+    پروتکل HTTP/2 تاخیر وب را از طریق جریان‌های چندگانه و فشرده‌سازی سرآیند روی یک اتصال کاهش می‌دهد.
+
+27. NAT allows multiple private network devices to share a single public IPv4 address.
+    فناوری NAT به چندین دستگاه شبکه خصوصی اجازه می‌دهد یک آدرس IPv4 عمومی را به اشتراک بگذارند.
+
+28. Subnet masks divide an IP address into network prefix and host identifier bits.
+    ماسک زیرشبکه یک آدرس IP را به بخش پیشوند شبکه و شناسه میزبان تقسیم می‌کند.
+
+29. TLS encrypts application-layer traffic to guarantee confidentiality and data integrity.
+    پروتکل TLS ترافیک لایه کاربرد را رمزنگاری می‌کند تا محرمانگی و یکپارچگی داده تضمین شود.
+
+30. UDP sacrifices delivery guarantees to achieve minimal overhead for real-time streaming.
+    پروتکل UDP تضمین تحویل را فدا می‌کند تا کمترین سربار را برای پخش زنده بلادرنگ فراهم کند.
+
+31. BGP exchanges routing reachability information between autonomous systems across the internet backbone.
+    پروتکل BGP اطلاعات دسترس‌پذیری مسیر را بین سیستم‌های مستقل در ستون فقرات اینترنت تبادل می‌کند.
+
+32. ARP resolves an IPv4 address to its corresponding physical MAC address on a local LAN.
+    پروتکل ARP یک آدرس IPv4 را به آدرس فیزیکی MAC متناظر آن در شبکه محلی ترجمه می‌کند.
+
+######################################################################
+# Category 4: Software Engineering / مهندسی نرم‌افزار
+######################################################################
+
+33. Clean architecture separates domain business rules from UI frameworks and database drivers.
+    معماری تمیز قوانین تجاری دامنه را از چارچوب‌های رابط کاربری و درایورهای پایگاه‌داده جدا می‌کند.
+
+34. Dependency injection decouples object creation from behavior to simplify unit testing.
+    تزریق وابستگی ساخت اشیا را از رفتار آن‌ها جدا می‌کند تا تست واحد ساده‌تر شود.
+
+35. Continuous integration automatically builds and tests code commits before merging branches.
+    یکپارچه‌سازی مداوم تغییرات کد را پیش از ادغام شاخه‌ها به‌صورت خودکار می‌سازد و آزمایش می‌کند.
+
+36. Single Responsibility Principle states that a module should have one clear reason to change.
+    اصل تک‌مسئولیتی بیان می‌کند که هر ماژول باید تنها یک دلیل مشخص برای تغییر داشته باشد.
+
+37. Refactoring improves internal code readability and structure without altering external behavior.
+    بازآرایی ساختار و خوانایی داخلی کد را بدون تغییر رفتار بیرونی آن بهبود می‌بخشد.
+
+38. Regression testing ensures new code updates do not break previously working functionality.
+    تست رگرسیون اطمینان می‌دهد که به‌روزرسانی‌های جدید عملکردهای سالم قبلی را خراب نمی‌کنند.
+
+39. Agile sprints deliver incremental working software through short iterative feedback loops.
+    اسپرینت‌های چابک نرم‌افزار قابل اجرا را به‌صورت تدریجی در چرخه‌های کوتاه بازخورد ارائه می‌دهند.
+
+40. Technical debt accumulates when quick workarounds replace sustainable software design.
+    بدهی فنی زمانی انباشته می‌شود که راه‌حل‌های موقت سریع جایگزین طراحی پایدار نرم‌افزار شوند.
+
+41. Code reviews catch subtle logic bugs early and spread architectural knowledge across the team.
+    بازبینی کد خطاهای ظریف منطقی را زود شناسایی کرده و دانش معماری را در تیم منتشر می‌کند.
+
+42. Semantic versioning communicates breaking changes, new features, and patches clearly.
+    نسخه‌گذاری معنایی تغییرات ناسازگار، قابلیت‌های جدید و وصله‌های اصلاحی را به‌روشنی بیان می‌کند.
+
+######################################################################
+# Category 5: Databases & Data Systems / پایگاه‌داده و سامانه‌های داده
+######################################################################
+
+43. ACID transactions guarantee atomicity, consistency, isolation, and durability in databases.
+    تراکنش‌های ACID اتمی بودن، سازگاری، ایزوله‌سازی و ماندگاری را در پایگاه‌های داده تضمین می‌کنند.
+
+44. B-Tree indexes speed up range queries and equality lookups on large disk-based tables.
+    شاخص‌های درخت B پرس‌وجوهای بازه‌ای و جستجوهای تساوی را در جداول بزرگ دیسکی تسریع می‌کنند.
+
+45. Database normalization reduces redundant data and prevents update anomalies across tables.
+    نرمال‌سازی پایگاه‌داده افزونگی داده را کاهش داده و از ناهنجاری‌های به‌روزرسانی جلوگیری می‌کند.
+
+46. Write-ahead logging records changes sequentially before modifying database pages for crash recovery.
+    ثبت پیش‌از‌نوشتن تغییرات را پیش از اصلاح صفحات پایگاه‌داده برای بازیابی پس از خطا ذخیره می‌کند.
+
+47. Sharding partitions large datasets horizontally across multiple independent database nodes.
+    شردینگ مجموعه داده‌های بزرگ را به‌صورت افقی بین چندین گره مستقل پایگاه‌داده تقسیم می‌کند.
+
+48. Connection pooling reuses active database sockets to reduce handshake latency under load.
+    استخر اتصال سوکت‌های فعال پایگاه‌داده را مجددا استفاده می‌کند تا تاخیر زیر بار کاهش یابد.
+
+49. Denormalization trades extra storage space for faster read performance in analytical workloads.
+    غیرنرمال‌سازی فضای ذخیره‌سازی بیشتر را با سرعت بالاتر خواندن در بارهای تحلیلی معاوضه می‌کند.
+
+50. CAP theorem states a distributed store cannot simultaneously guarantee consistency, availability, and partition tolerance.
+    قضیه CAP بیان می‌کند یک سامانه توزیع‌شده نمی‌تواند هم‌زمان سازگاری، دسترس‌پذیری و تحمل پارتیشن را تضمین کند.
+
+######################################################################
+# Category 6: Computer Architecture / معماری کامپیوتر
+######################################################################
+
+51. Instruction pipelining overlaps fetch, decode, and execute stages to raise CPU throughput.
+    خط لوله دستورالعمل مراحل واکشی، رمزگشایی و اجرا را هم‌پوشان می‌کند تا توان عملیاتی CPU افزایش یابد.
+
+52. Cache locality exploits spatial and temporal reuse to minimize slow main memory stalls.
+    محلیت کش از استفاده مجدد مکانی و زمانی بهره می‌برد تا توقف‌های حافظه اصلی کند را به حداقل برساند.
+
+53. Branch prediction speculatively guesses conditional jump outcomes to keep the pipeline full.
+    پیش‌بینی پرش نتیجه پرش‌های شرطی را حدس می‌زند تا خط لوله پردازنده پر باقی بماند.
+
+54. RISC architectures favor fixed-length instructions and load-store memory access patterns.
+    معماری‌های RISC دستورالعمل‌های با طول ثابت و الگوی دسترسی حافظه بارگذاری-ذخیره را ترجیح می‌دهند.
+
+55. SIMD instructions apply a single arithmetic operation across multiple vector data lanes at once.
+    دستورالعمل‌های SIMD یک عملیات حسابی واحد را هم‌زمان روی چندین مسیر داده برداری اعمال می‌کنند.
+
+56. Cache coherence protocols ensure multiple CPU cores observe consistent values for shared memory.
+    پروتکل‌های انسجام کش تضمین می‌کنند هسته‌های متعدد پردازنده مقادیر یکسانی از حافظه مشترک ببینند.
+
+57. Out-of-order execution schedules independent instructions dynamically around data hazards.
+    اجرای خارج از ترتیب دستورالعمل‌های مستقل را به‌صورت پویا پیرامون مخاطرات داده زمان‌بندی می‌کند.
+
+58. Direct Memory Access lets peripherals transfer data to RAM without occupying the CPU.
+    دسترسی مستقیم به حافظه به تجهیزات جانبی اجازه می‌دهد داده را بدون اشغال پردازنده به رم منتقل کنند.
+
+######################################################################
+# Category 7: AI & Machine Learning / هوش مصنوعی و یادگیری ماشین
+######################################################################
+
+59. Gradient descent iteratively updates model weights in the opposite direction of loss gradients.
+    گرادیان کاهشی وزن‌های مدل را به‌صورت تکراری در خلاف جهت گرادیان تابع خطا به‌روزرسانی می‌کند.
+
+60. Overfitting occurs when a model memorizes training noise and fails to generalize to unseen data.
+    بیش‌برازش زمانی رخ می‌دهد که مدل نویز داده آموزش را حفظ کرده و روی داده‌های جدید تعمیم ندهد.
+
+61. Self-attention enables transformers to weigh relationships between all tokens in a sequence.
+    مکانیزم خودتوجهی به ترنسفورمرها امکان می‌دهد ارتباط بین تمام توکن‌های یک دنباله را وزن‌دهی کنند.
+
+62. Regularization techniques such as dropout and weight decay penalize overly complex models.
+    تکنیک‌های تنظیم‌سازی مانند حذف تصادفی و کاهش وزن مدل‌های بیش‌ازحد پیچیده را جریمه می‌کنند.
+
+63. Cross-validation partitions datasets into multiple folds to estimate generalization accuracy reliably.
+    اعتبارسنجی متقاطع داده‌ها را به چند بخش تقسیم می‌کند تا دقت تعمیم‌پذیری به‌طور مطمئن برآورد شود.
+
+64. Vector embeddings map words and images into dense semantic spaces for similarity search.
+    جاسازی برداری کلمات و تصاویر را به فضاهای معنایی متراکم برای جستجوی شباهت نگاشت می‌کند.
+
+65. Backpropagation applies the chain rule of calculus to propagate error gradients across layers.
+    پس‌انتشار خطا از قاعده زنجیره‌ای حساب دیفرانسیل برای انتقال گرادیان خطا بین لایه‌ها استفاده می‌کند.
+
+66. Quantization compresses neural network weights from 32-bit floats to 8-bit or 4-bit integers.
+    کوانتیزه‌سازی وزن‌های شبکه عصبی را از اعداد اعشاری ۳۲ بیتی به اعداد صحیح ۸ یا ۴ بیتی فشرده می‌کند.
+
+######################################################################
+# Category 8: Cybersecurity & Cryptography / امنیت سایبری و رمزنگاری
+######################################################################
+
+67. Asymmetric cryptography uses a public key for encryption and a private key for decryption.
+    رمزنگاری نامتقارن از کلید عمومی برای رمزگذاری و از کلید خصوصی برای رمزگشایی استفاده می‌کند.
+
+68. Salted password hashing protects stored credentials against precomputed rainbow table attacks.
+    درهم‌سازی رمز عبور همراه با نمک از اطلاعات ذخیره‌شده در برابر حملات جدول رنگین‌کمان محافظت می‌کند.
+
+69. Parameterized SQL queries separate code from user input to prevent SQL injection attacks.
+    پرس‌وجوهای پارامتریک SQL کد را از ورودی کاربر جدا می‌کنند تا جلوی تزریق SQL گرفته شود.
+
+70. Zero-trust security verifies every request explicitly regardless of internal network location.
+    امنیت اعتماد صفر هر درخواست را بدون توجه به موقعیت شبکه داخلی به‌صورت صریح احراز هویت می‌کند.
+
+71. Digital signatures combine cryptographic hashes and private keys to verify sender authenticity.
+    امضای دیجیتال هش رمزنگاری‌شده و کلید خصوصی را ترکیب می‌کند تا اصالت فرستنده تایید شود.
+
+72. Rate limiting mitigates brute-force and denial-of-service attempts on public API endpoints.
+    محدودسازی نرخ درخواست حملات جستجوی فراگیر و از کار انداختن سرویس را در APIهای عمومی مهار می‌کند.
+
+######################################################################
+# Category 9: Mobile & Web Development / توسعه وب و موبایل
+######################################################################
+
+73. Declarative UI frameworks like Jetpack Compose redraw views automatically when state changes.
+    چارچوب‌های رابط کاربری اعلانی مانند Jetpack Compose با تغییر وضعیت نماها را خودکار بازترسیم می‌کنند.
+
+74. Kotlin Coroutines simplify asynchronous background work without deeply nested callbacks.
+    کوروتین‌های کاتلین کارهای ناهمگام پس‌زمینه را بدون توابع بازگشتی تودرتو ساده می‌کنند.
+
+75. StateFlow exposes observable reactive state streams safely tied to lifecycle scopes.
+    جریان StateFlow وضعیت واکنش‌گرای قابل مشاهده را به‌صورت ایمن متصل به چرخه حیات ارائه می‌دهد.
+
+76. Lazy lists recycle off-screen view items to maintain smooth 60fps scrolling performance.
+    لیست‌های تنبل آیتم‌های خارج از صفحه را بازیافت می‌کنند تا پیمایش روان ۶۰ فریم حفظ شود.
+
+77. RESTful APIs represent resources via standard HTTP methods and stateless request payloads.
+    رابط‌های RESTful منابع را از طریق متدهای استاندارد HTTP و درخواست‌های بدون وضعیت نمایش می‌دهند.
+
+78. Responsive layouts adapt seamlessly across compact phones, foldables, and wide tablet screens.
+    چیدمان‌های واکنش‌گرا به‌راحتی با گوشی‌های کوچک، تاشو و صفحات عریض تبلت سازگار می‌شوند.
+
+######################################################################
+# Category 10: Cloud & DevOps / رایانش ابری و دوآپس
+######################################################################
+
+79. Containers package an application with its exact runtime libraries for consistent deployment.
+    کانتینرها برنامه را همراه با کتابخانه‌های دقیق زمان اجرا برای استقرار یکسان بسته‌بندی می‌کنند.
+
+80. Kubernetes orchestrates container scheduling, automated rollouts, and self-healing replicas.
+    کوبرنتیز زمان‌بندی کانتینرها، انتشار خودکار و بازیابی خودکار نسخه‌ها را مدیریت می‌کند.
+
+81. Infrastructure as Code defines cloud servers and networks declaratively in versioned files.
+    زیرساخت به‌عنوان کد سرورها و شبکه‌های ابری را به‌صورت اعلانی در فایل‌های نسخه‌بندی تعریف می‌کند.
+
+82. Load balancers distribute incoming requests evenly across healthy backend server instances.
+    متعادل‌کننده‌های بار درخواست‌های ورودی را به‌طور یکنواخت بین سرورهای سالم توزیع می‌کنند.
+
+83. Distributed tracing tracks request latency across microservices to pinpoint performance bottlenecks.
+    ردیابی توزیع‌شده تاخیر درخواست را در میکروسرویس‌ها دنبال می‌کند تا گلوگاه‌های کارایی شناسایی شوند.
+
+84. Blue-green deployment switches production traffic instantly between identical staging environments.
+    استقرار آبی-سبز ترافیک تولید را فورا بین دو محیط یکسان جابه‌جا می‌کند تا قطعی به صفر برسد.

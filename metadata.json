@@ -1,0 +1,6 @@
+{
+  "name": "مهندسی کامپیوتر",
+  "description": "اپلیکیشن آموزشی مهندسی کامپیوتر با اسلاید تمام‌صفحه، جعبه لایتنر، ورود فایل txt، پرامپت ساخت فایل و شخصی‌سازی تم و فونت",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
